@@ -27,6 +27,9 @@ All notable changes to Snake demo are documented here.
   name entry and the Scores list look like an arcade machine, with letters made of pixels." after the high score line
   (history text only, no change to behaviour; #97).
 - README: one sentence says the project was developed with the assistance of AI (#106).
+- Review notes: the doc comment of `nextLevel` says the `won` game it returns has no queued turns; a blank line between
+  two approval lines of the specification's front matter; a corrected comment in the banner test (comments and text
+  only, no change to behaviour; PBI-2.8 and PBI-2.10 (d), (e), (g); #107).
 
 ## [0.2.0] - 2026-11-16
 

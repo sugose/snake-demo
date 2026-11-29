@@ -49,6 +49,7 @@ special level, the page says that a shield was lost, how many remain and
 what to do to go on (2.12 (10)). The wording is Clead's, sent to him at
 2026-11-10 00:00; he accepted it at 00:03 ("apyr") (`DECISIONS.md`,
 PO-171).
+
 Approved: Adam, 2026-11-10 00:03, in chat: on entering a special level,
 a blinking "Special Level" text over the board for 3 seconds; at 00:04
 ("apyr") he accepted Clead's option 1 of 00:03, that the text blinks

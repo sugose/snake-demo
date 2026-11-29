@@ -321,7 +321,7 @@ test.describe('the blinking "Special Level" text (docs/SPEC.md 2.12 (11))', () =
       if (step % 2 === 1) await expect(banner).toBeHidden();
       else await expect(banner).toBeVisible();
     }
-    // 2750 ms: shown; at 3000 ms it goes for good.
+    // 2750 ms: hidden (an odd step); at 3000 ms the text goes for good.
     await page.clock.runFor(250);
     await expect(banner).toBeHidden();
     // One blink step later it does not come back.

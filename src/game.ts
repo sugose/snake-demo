@@ -498,8 +498,8 @@ export function pauseIfRunning(state: GameState): GameState {
 /**
  * Goes on from a cleared level (docs/SPEC.md 2.10 (3), 2.11): the next level, laid out anew with
  * the snake as long as it is, in `ready`, no dots eaten and no queued turns. If the board has not
- * enough cells for it, the game is `won` with the level, score and snake as they are, and no
- * obstacles or dot.
+ * enough cells for it, the game is `won` with the level, score and snake as they are, no queued
+ * turns, and no obstacles or dot.
  */
 function nextLevel(cleared: GameState, choose: Chooser): GameState {
   const level = cleared.level + 1;
