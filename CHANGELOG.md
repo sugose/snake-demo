@@ -30,6 +30,9 @@ All notable changes to Snake demo are documented here.
 - Review notes: the doc comment of `nextLevel` says the `won` game it returns has no queued turns; a blank line between
   two approval lines of the specification's front matter; a corrected comment in the banner test (comments and text
   only, no change to behaviour; PBI-2.8 and PBI-2.10 (d), (e), (g); #107).
+- `docs/DEV_INFRASTRUCTURE.md` and `docs/NEXT_SESSION.md` say how a session reads the staging file as the product
+  office's Rules have it (#109).
+- Records only (backlog, status, staging file, changelog): #98, #100, #101, #102, #103, #105 and #108.
 
 ## [0.2.0] - 2026-11-16
 
@@ -147,6 +150,12 @@ All notable changes to Snake demo are documented here.
   focus on the New game button. After a click on a button or a panel closing the focus stays on a button, so Space or Enter
   then presses it; P, the arrow keys and W, A, S, D act on the game as before (#76, PBI-2.24). Specified in #72.
 - Version 0.2.0 set; the history has its 0.2.0 entry and the 0.1.0 entry covers the first release only. (#93)
+- The specification: wording on the event log, the Copy button's green and the arcade look (#68); the element that
+  scrolls is the Tab stop of the records table and of the history text (#87); the test list of the version history and
+  two more cases (#90).
+- Browser tests of the New game line with a panel open and of the contrast of the Copy button's green (#69).
+- Records only (backlog, status, changelog): #15, #25, #48, #49, #52, #53, #54, #55, #56, #57, #58, #59, #60, #61, #63,
+  #67, #73, #75, #77, #79, #81, #82, #85, #89, #91 and #94.
 
 ### Removed
 
@@ -159,4 +168,4 @@ All notable changes to Snake demo are documented here.
   factoincognito/ai-project-template-v2@8d5ee3bd90cc6632a3510c497f175a748bd2790a.
 - Language pack: web.
 - Licence: polyform-noncommercial-1.0.0.
-- Set up by bootstrap-project.sh.
+- Set up by bootstrap-project.sh (#1).
