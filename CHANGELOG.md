@@ -32,6 +32,9 @@ All notable changes to Snake demo are documented here.
   only, no change to behaviour; PBI-2.8 and PBI-2.10 (d), (e), (g); #107).
 - `docs/DEV_INFRASTRUCTURE.md` and `docs/NEXT_SESSION.md` say how a session reads the staging file as the product
   office's Rules have it (#109).
+- The product office's central scripts check and merge the pull requests of this repository (product-office PO-242). The
+  workflow `changelog.yml`, a reminder after a merge, is gone; a test lets no workflow comment on a pull request; the
+  pull request template has the parts that the scripts ask for (#110).
 - Records only (backlog, status, staging file, changelog): #98, #100, #101, #102, #103, #105 and #108.
 
 ## [0.2.0] - 2026-11-16
