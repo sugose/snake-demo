@@ -35,6 +35,9 @@ All notable changes to Snake demo are documented here.
 - The product office's central scripts check and merge the pull requests of this repository (product-office PO-242). The
   workflow `changelog.yml`, a reminder after a merge, is gone; a test lets no workflow comment on a pull request; the
   pull request template has the parts that the scripts ask for (#110).
+- `README.md` says that Clead starts Crog, as an agent of its own session, and that VS Code is for reading, building and
+  debugging the code; `docs/DEV_INFRASTRUCTURE.md` gives a PR title in the form that the product office's Process P-2
+  § 2 (3) sets (#111).
 - Records only (backlog, status, staging file, changelog): #98, #100, #101, #102, #103, #105 and #108.
 
 ## [0.2.0] - 2026-11-16
